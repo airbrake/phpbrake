@@ -134,6 +134,14 @@ set_exception_handler([$this, 'onException']);
 register_shutdown_function([$this, 'onShutdown']);
 ```
 
+To exercise error suppression with a local, network-free PHP app, install the
+dependencies and run:
+
+```bash
+composer install
+php examples/error-handler-suppression.php
+```
+
 ## Laravel integration
 
 See https://github.com/TheoKouzelis/laravel-airbrake
